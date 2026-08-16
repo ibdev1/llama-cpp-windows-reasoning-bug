@@ -68,8 +68,7 @@ Qwen3.5 is a reasoning model — before answering, it generates a `<think>...</t
 
 **Result:** the model entered a loop of repeatedly re-litigating its own reasoning — visibly stuck on phrases like "Wait, one more check... Actually, looking at the content... Wait, I need to check the instruction again..." — without ever emitting `</think>` or producing a final answer.
 
-<img width="938" height="378" alt="1_reasoning_loop_bug png" src="https://github.com/user-attachments/assets/3e217967-46a8-487b-8e35-bc5fc0404b5d" />
-
+<img width="1017" height="550" alt="Screenshot 2026-08-16 201814" src="https://github.com/user-attachments/assets/a57b0d58-372e-4d26-a862-fbe6bf9dd4cb" />
 
 Server log (`n_gen` = tokens generated so far for that task):
 
