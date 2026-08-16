@@ -68,7 +68,8 @@ Qwen3.5 is a reasoning model — before answering, it generates a `<think>...</t
 
 **Result:** the model entered a loop of repeatedly re-litigating its own reasoning — visibly stuck on phrases like "Wait, one more check... Actually, looking at the content... Wait, I need to check the instruction again..." — without ever emitting `</think>` or producing a final answer.
 
-![Screenshot showing the reasoning loop](https://github.com/user-attachments/assets/c7fee06c-c610-4f3f-b87e-26350720d4d7)
+<img width="938" height="378" alt="1_reasoning_loop_bug png" src="https://github.com/user-attachments/assets/3e217967-46a8-487b-8e35-bc5fc0404b5d" />
+
 
 Server log (`n_gen` = tokens generated so far for that task):
 
@@ -109,7 +110,8 @@ Both requests stopped cleanly right around the 512-token budget (plus a small am
 
 ...after burning 528 tokens reasoning about how to answer it, but with a clean transition into an actual response.
 
-![Clean response after reasoning budget cutoff](https://github.com/user-attachments/assets/fbdb2c6a-441f-4d68-965e-930b6ee86d4c)
+<img width="840" height="602" alt="2_fixed_clean_response png" src="https://github.com/user-attachments/assets/5ee929c4-b50c-43e8-9f06-5df22375c366" />
+
 
 ## What I learned digging into the upstream issue
 
